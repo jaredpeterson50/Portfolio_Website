@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Masters Courses – Cybersecurity Portfolio</title>
+  <style>
+    body {
+      background: #1a1a1a;
+      color: #f1f1f1;
+      font-family: Arial, sans-serif;
+      padding: 2rem 3rem;
+      line-height: 1.6;
+    }
+
+    h1, h2 {
+      color: #00e6ff;
+      margin-bottom: 0.5rem;
+    }
+
+    .section {
+      margin-bottom: 2rem;
+    }
+
+    .course {
+      background: #2a2a2a;
+      padding: 1.25rem 1.5rem;
+      border-left: 4px solid #00e6ff;
+      margin-bottom: 1rem;
+      border-radius: 6px;
+    }
+
+    .meta {
+      color: rgba(241,241,241,0.75);
+      font-size: 0.95rem;
+      margin-top: 0.25rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-top: 0.75rem;
+    }
+
+    .tag {
+      background: #111;
+      border: 1px solid rgba(0,230,255,0.35);
+      color: #00e6ff;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      white-space: nowrap;
+    }
+
+    .note {
+      color: rgba(241,241,241,0.8);
+      font-size: 0.95rem;
+    }
+
+    .links {
+      margin-top: 0.9rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+    }
+
+    .links a {
+      color: #00e6ff;
+      text-decoration: none;
+      font-weight: 600;
+      border-bottom: 1px dashed rgba(0,230,255,0.55);
+      padding-bottom: 2px;
+    }
+
+    .links a:hover {
+      border-bottom-style: solid;
+    }
+
+    .links .sep {
+      color: rgba(241,241,241,0.55);
+      font-weight: 400;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="section">
+    <h1>Masters Course Summaries</h1>
+    <p class="note">
+      A quick overview of my master’s-level coursework and hands-on work. Each course links to its syllabus, and (where available) project repos and writeups.
+    </p>
+  </div>
+
+  <div class="course">
+    <h2>CSE 543: Information Assurance &amp; Security</h2>
+    <p>
+      Completed CTF-style security labs (pwn.college) covering packet spoofing and low-level networking attacks.
+      Crafted packets with Scapy, validated behavior using tcpdump/Wireshark, and used netcat to initiate/inspect connections.
+      Practiced web application testing (SQL injection) with Burp Suite and performed crash analysis on C programs using fuzzing and GDB.
+    </p>
+<div class="links">
+  <a href="./syllabus/CSE%20543_Spring%20B%202024_Syllabus.pdf" target="_blank" rel="noopener">Syllabus</a>
+</div>
+
+    <div class="tags">
+      <span class="tag">Scapy</span><span class="tag">Wireshark</span><span class="tag">tcpdump</span><span class="tag">Burp Suite</span><span class="tag">GDB</span><span class="tag">Fuzzing</span>
+    </div>
+  </div>
+
+  <div class="course">
+    <h2>CSE 539: Applied Cryptography</h2>
+    <p>
+      Studied modern cryptography foundations including Diffie–Hellman key exchange for establishing a shared secret over insecure channels
+      (public generator/modulus, private exponents) and why authentication is required to prevent MITM attacks. Covered block vs. stream encryption
+      and how confusion/diffusion are achieved using substitution and permutation (AES design principles).
+    </p>
+<div class="links">
+  <a href="./syllabus/CSE%20539_Fall%20A%202024_Syllabus.pdf" target="_blank" rel="noopener">Syllabus</a>
+</div>
+
+    <div class="tags">
+      <span class="tag">Diffie–Hellman</span><span class="tag">AES</span><span class="tag">Discrete Log</span><span class="tag">MITM</span><span class="tag">Certificates</span>
+    </div>
+  </div>
+
+  <div class="course">
+    <h2>CSE 571: Artificial Intelligence</h2>
+    <p>
+      Covered core AI concepts including problem solving and decision-making methods. (Planned: add 2–3 concrete assignments and artifacts to this page.)
+    </p>
+<div class="links">
+<div class="links">
+  <a href="./syllabus/CSE%20571_Fall%20B%202024_Syllabus.pdf" target="_blank" rel="noopener">Syllabus</a>
+  <span class="sep">-</span>
+  <a href="https://github.com/jaredpeterson50/CSE571_Project4_NN" target="_blank" rel="noopener">Collision Prediction Project</a>
+</div>
+</div>
+
+    <div class="tags">
+      <span class="tag">Search</span><span class="tag">Reasoning</span><span class="tag">Agents</span>
+    </div>
+  </div>
+
+  <div class="course">
+    <h2>CSE 545: Software Security</h2>
+    <p>
+      Focused on reverse engineering and vulnerability analysis. Used GDB, Ghidra, and IDA to inspect binaries, translate assembly into higher-level
+      understanding (including decompilation/pseudocode), and identify vulnerability patterns relevant to malware analysis and exploit development.
+    </p>
+<div class="links">
+  <a href="./syllabus/CSE%20545_Spring%20A%202025_Syllabus.pdf" target="_blank" rel="noopener">Syllabus</a>
+</div>
+
+    <div class="tags">
+      <span class="tag">Ghidra</span><span class="tag">IDA</span><span class="tag">GDB</span><span class="tag">Reverse Engineering</span><span class="tag">Binary Analysis</span>
+    </div>
+  </div>
+
+  <div class="course">
+    <h2>CSE 572: Data Mining</h2>
+    <p>
+      Explored data mining methods to discover non-obvious relationships in data, emphasizing practical insight extraction and evaluation.
+    </p>
+<div class="links">
+<div class="links">
+  <a href="./syllabus/CSE%20572_Spring%20B%202025_Syllabus.pdf" target="_blank" rel="noopener">Syllabus</a>
+  <span class="sep">-</span>
+  <a href="https://github.com/jaredpeterson50/CSE_572_Data_Mining_Cluster_Validation" target="_blank" rel="noopener">Cluster Validation</a>
+</div>
+</div>
+
+    <div class="tags">
+      <span class="tag">Patterns</span><span class="tag">Clustering</span><span class="tag">Classification</span>
+    </div>
+  </div>
+
+  <div class="course">
+    <h2>CSE 579: Knowledge Representation</h2>
+    <p>
+      Studied formal approaches to representing knowledge and reasoning over rules/constraints to infer new facts from defined models.
+    </p>
+<div class="links">
+<div class="links">
+  <a href="./syllabus/CSE%20579_Summer%20C%202025_Syllabus-1.pdf" target="_blank" rel="noopener">Syllabus</a>
+  <span class="sep">-</span>
+  <a href="https://github.com/jaredpeterson50/CSE_579_Clingo_Automated_Warehouse" target="_blank" rel="noopener">Clingo Answer Set Programming Automated Warehouse</a>
+  <span class="sep">-</span>
+  <a href="https://github.com/jaredpeterson50/CSE_579_Clingo_Automated_Warehouse/blob/main/CSE579_JaredPeterson_Automated%20Warehouse_Scenario_Project_Part_4.pdf" target="_blank" rel="noopener">Automated Warehouse Writeup</a>
+</div>
+</div>
+
+    <div class="tags">
+      <span class="tag">Logic</span><span class="tag">Rules</span><span class="tag">Constraints</span>
+    </div>
+  </div>
+
+  <div class="course">
+    <h2>CSE 565: Software Verification, Validation, and Testing</h2>
+    <p>
+      Developed practical testing skills across the lifecycle including equivalence partitioning, boundary value analysis, structural coverage,
+      and test planning with measurable quality metrics.
+    </p>
+<div class="links">
+<div class="links">
+  <a href="./syllabus/CSE%20565_Fall%20A%202025_Syllabus.pdf" target="_blank" rel="noopener">Syllabus</a>
+  <span class="sep">-</span>
+  <a href="https://github.com/jaredpeterson50/CSE565_TestingValidation/tree/main/Design_of_Experiments" target="_blank" rel="noopener">Design of Experiments Instructions</a>
+  <span class="sep">-</span>
+  <a href="https://github.com/jaredpeterson50/CSE565_TestingValidation/blob/main/Design_of_Experiments/Peterson_Jared_CSE565_Design_of_Experiments_Report.pdf" target="_blank" rel="noopener">Design of Experiments Writeup</a>
+  <span class="sep">-</span>
+  <a href="https://github.com/jaredpeterson50/CSE565_TestingValidation/tree/main/Structural_Testing" target="_blank" rel="noopener">Structural Testing Instructions</a>
+  <span class="sep">-</span>
+  <a href="https://github.com/jaredpeterson50/CSE565_TestingValidation/blob/main/Structural_Testing/Peterson_Jared_CSE565_Structural_Testing_Report.pdf" target="_blank" rel="noopener">Structural Testing Writeup</a>
+</div>
+</div>
+
+    <div class="tags">
+      <span class="tag">Test Design</span><span class="tag">Coverage</span><span class="tag">Quality Metrics</span>
+    </div>
+  </div>
+
+  <div class="course">
+    <h2>CSE 511: Data Processing at Scale</h2>
+    <p>
+      Implemented data processing projects using PostgreSQL and explored NoSQL tradeoffs. Worked with Hadoop and Spark for scalable multi-GB
+      processing, focusing on partitioning, parallelism, and performance considerations.
+    </p>
+<div class="links">
+<div class="links">
+  <a href="./syllabus/CSE%20511_Fall%20B%202025_Syllabus.pdf" target="_blank" rel="noopener">Syllabus</a>
+  <span class="sep">-</span>
+  <a href="https://github.com/jaredpeterson50/CSE511_hot_spot_apache_spark" target="_blank" rel="noopener">Apache Spark Project</a>
+  <span class="sep">-</span>
+  <a href="https://github.com/jaredpeterson50/CSE511_hot_spot_apache_spark/blob/main/Peterson_Jared_CSE511_Hot%20Spot%20Analysis%20Project%20Report.pdf" target="_blank" rel="noopener">Apache Spark Project Writeup</a>
+  <span class="sep">-</span>
+  <a href="https://github.com/jaredpeterson50/CSE511_NOSQL_Project" target="_blank" rel="noopener">NoSQL Project</a>
+  <span class="sep">-</span>
+  <a href="https://github.com/jaredpeterson50/CSE511_NOSQL_Project/blob/main/Peterson_Jared_CSE511_NoSQL%20Project%20Report.pdf" target="_blank" rel="noopener">NoSQL Project Writeup</a>
+</div>
+</div>
+
+    <div class="tags">
+      <span class="tag">PostgreSQL</span><span class="tag">NoSQL</span><span class="tag">Hadoop</span><span class="tag">Spark</span>
+    </div>
+  </div>
+
+  <div class="course">
+    <h2>CSE 548: Advanced Computer Network Security</h2>
+    <p>
+      Built SDN/NFV security projects using GNS3 and virtual machines, including stateless/stateful firewall logic with packet inspection.
+      Final work trained a neural network on NSL-KDD subsets and evaluated detection performance on unseen traffic.
+    </p>
+<div class="links">
+  <a href="./syllabus/" target="_blank" rel="noopener">Syllabus</a>
+</div>
+
+    <div class="tags">
+      <span class="tag">SDN</span><span class="tag">NFV</span><span class="tag">GNS3</span><span class="tag">Firewalls</span><span class="tag">NSL-KDD</span><span class="tag">Neural Nets</span>
+    </div>
+  </div>
+
+  <div class="course">
+    <h2>CSE 575: Statistical Machine Learning</h2>
+    <p>
+      Focused on the mathematical foundations behind machine learning and model evaluation, emphasizing why algorithms work and how to diagnose performance.
+    </p>
+<div class="links">
+  <a href="./syllabus/CSE%20575_Fall%20A%202025_Syllabus.pdf" target="_blank" rel="noopener">Syllabus</a>
+  <span class="sep">•</span>
+  <a href="https://github.com/jaredpeterson50/CSE575_KMeans" target="_blank" rel="noopener">K-Means Repo</a>
+  <span class="sep">•</span>
+  <a href="https://github.com/jaredpeterson50/CSE575_Classification_NN" target="_blank" rel="noopener">Classification NN Repo</a>
+</div>
+
+    <div class="tags">
+      <span class="tag">Probability</span><span class="tag">Optimization</span><span class="tag">Model Evaluation</span>
+    </div>
+  </div>
+
+</body>
+</html>

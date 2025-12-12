@@ -1,0 +1,123 @@
+.bidTable{
+  display: block;
+}
+.bidButtons{
+  position:absolute;
+  display: inline-block;
+  overflow:hidden;
+  top:50px;
+  margin:40vh 40vw;  /*top right bottom left*/
+  transform: translateY(-50%);
+  border: 1px solid black;
+}
+.player1, .player2{
+  display: inline-block;
+  position: absolute;
+  width:10vw;
+  transform: translateX(-50%);
+}
+
+.player3, .player4{
+  display: inline-block;
+  position: absolute;
+  width:10vw;
+  transform: translateY(-50%);
+  transform:rotate(90deg);
+}
+body{
+  background-color: grey;
+}
+img{
+  max-width: 100%;
+}
+.p1c1{
+  left: 45%; 
+  
+}
+.p1c2{
+  left:47%;
+}
+.p1c3{
+  left:49%;
+}
+.p1c4{
+  left:51%;
+}
+.p1c5{
+  left:53%;
+}
+.p1c6{
+  left:55%;
+}
+.p3c1{
+  top:35vh;
+  left:2vw;
+}
+.p3c2{
+  top:38vh; 
+  left:2vw;          
+}
+.p3c3{
+  top:41vh;        
+  left:2vw;  
+}
+.p3c4{
+  top:44vh;  
+  left:2vw;      
+}
+.p3c5{
+  top:47vh; 
+  left:2vw;           
+}
+.p3c6{
+  top:50vh;   
+  left:2vw;        
+}
+.p2c1{
+  left: 45%;
+  bottom:2vh;          
+}
+.p2c2{
+  left: 47%;
+  bottom:2vh;          
+}
+.p2c3{
+  left: 49%;
+  bottom:2vh;         
+}
+.p2c4{
+  left: 51%;
+  bottom:2vh;       
+}
+.p2c5{
+  left: 53%;
+  bottom:2vh;     
+}
+.p2c6{
+  left: 55%;
+  bottom:2vh;        
+}
+.p4c1{
+  top:35vh;
+  right:5vw;
+}
+.p4c2{
+  top:38vh;
+  right:5vw;
+}
+.p4c3{
+  top:41vh;
+  right:5vw;
+}
+.p4c4{
+  top:44vh;
+  right:5vw;
+}
+.p4c5{
+  top:47vh;
+  right:5vw;
+}
+.p4c6{
+  top:50vh;
+  right:5vw;
+}
